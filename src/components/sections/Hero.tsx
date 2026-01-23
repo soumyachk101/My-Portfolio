@@ -38,7 +38,7 @@ const Hero = () => {
                     </div>
                 </motion.div>
 
-                <h1 className="font-display text-5xl md:text-7xl font-bold text-white mb-4 tracking-tight glitch-text">
+                <h1 className="font-display text-3xl md:text-7xl font-bold text-white mb-4 tracking-tight glitch-text">
                     SOUMYA CHAKRABORTY
                 </h1>
 

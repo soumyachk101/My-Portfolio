@@ -47,19 +47,19 @@ const Contact = () => {
                                 <div className="space-y-6 mb-8 md:mb-0">
                                     <div className="bg-black/30 border border-white/10 p-4 rounded-lg">
                                         <div className="text-accent-cyan font-mono text-xs mb-1">VAR_EMAIL</div>
-                                        <a href="mailto:soumyachk1@gmail.com" className="text-white font-mono hover:text-accent-cyan transition-colors">soumyachk1@gmail.com</a>
+                                        <a href="mailto:soumyachk1@gmail.com" className="text-white font-mono hover:text-accent-cyan transition-colors break-all">soumyachk1@gmail.com</a>
                                     </div>
                                     <div className="bg-black/30 border border-white/10 p-4 rounded-lg">
                                         <div className="text-accent-cyan font-mono text-xs mb-1">VAR_PHONE</div>
-                                        <a href="tel:+919083490037" className="text-white font-mono hover:text-accent-cyan transition-colors">+91 9083490037</a>
+                                        <a href="tel:+919083490037" className="text-white font-mono hover:text-accent-cyan transition-colors break-all">+91 9083490037</a>
                                     </div>
                                     <div className="bg-black/30 border border-white/10 p-4 rounded-lg">
                                         <div className="text-accent-cyan font-mono text-xs mb-1">VAR_GITHUB</div>
-                                        <a href="https://github.com/soumyachk101/soumyachk101" target="_blank" rel="noopener noreferrer" className="text-white font-mono hover:text-accent-cyan transition-colors">github.com/soumyachk101</a>
+                                        <a href="https://github.com/soumyachk101/soumyachk101" target="_blank" rel="noopener noreferrer" className="text-white font-mono hover:text-accent-cyan transition-colors break-all">github.com/soumyachk101</a>
                                     </div>
                                     <div className="bg-black/30 border border-white/10 p-4 rounded-lg">
                                         <div className="text-accent-cyan font-mono text-xs mb-1">VAR_LINKEDIN</div>
-                                        <a href="https://www.linkedin.com/in/soumya-chakraborty-102b24399?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" rel="noopener noreferrer" className="text-white font-mono hover:text-accent-cyan transition-colors">linkedin.com/in/soumya-chakraborty</a>
+                                        <a href="https://www.linkedin.com/in/soumya-chakraborty-102b24399?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" rel="noopener noreferrer" className="text-white font-mono hover:text-accent-cyan transition-colors break-all">linkedin.com/in/soumya-chakraborty</a>
                                     </div>
 
                                     <div className="pt-4">
