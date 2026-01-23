@@ -35,7 +35,10 @@ const ProjectCard = ({ title, desc, tags, image, link }: { title: string, desc: 
             className="relative h-[450px] w-full md:w-[350px] rounded-2xl bg-secondary border border-white/10 group cursor-pointer overflow-hidden"
         >
             <div
-                style={{ transform: "translateZ(50px)" }}
+                style={{
+                    transform: "translateZ(50px)",
+                    backgroundImage: image ? `url(${image})` : undefined
+                }}
                 className="absolute inset-0 z-0 bg-cover bg-center opacity-40 group-hover:opacity-60 transition-opacity duration-500"
 
             >
@@ -57,7 +60,7 @@ const ProjectCard = ({ title, desc, tags, image, link }: { title: string, desc: 
                     ))}
                 </div>
                 <div className="flex gap-4">
-                    <button className="px-4 py-2 bg-accent-cyan text-black font-bold text-xs uppercase tracking-widest rounded hover:bg-white transition-colors">View Demo</button>
+                    <a href={link} target="_blank" rel="noopener noreferrer" className="px-4 py-2 bg-accent-cyan text-black font-bold text-xs uppercase tracking-widest rounded hover:bg-white transition-colors">View Demo</a>
                     <button className="px-4 py-2 border border-white/30 text-white font-bold text-xs uppercase tracking-widest rounded hover:bg-white/10 transition-colors">GitHub</button>
                 </div>
             </div>

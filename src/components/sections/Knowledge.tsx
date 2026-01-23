@@ -33,7 +33,7 @@ const LanguageWave = ({ name, fluency }: { name: string, fluency: string }) => {
                         key={i}
                         animate={{ height: [10, 20, 10] }}
                         transition={{
-                            duration: 0.5 + Math.random() * 0.5,
+                            duration: 0.5 + (i % 3) * 0.2,
                             repeat: Infinity,
                             ease: "easeInOut",
                             delay: i * 0.1
