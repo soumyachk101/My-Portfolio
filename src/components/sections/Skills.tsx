@@ -16,11 +16,11 @@ const SkillNode = ({ name, level, x, y, delay, color = 'text-accent-cyan' }: Ski
             whileInView={{ opacity: 1, scale: 1 }}
             viewport={{ once: true }}
             transition={{ delay, duration: 0.5, type: 'spring' }}
-            className={`absolute flex flex-col items-center justify-center p-4 rounded-full border border-white/10 bg-secondary/80 backdrop-blur-sm z-10 hover:border-accent-cyan/50 transition-colors shadow-[0_0_15px_rgba(0,0,0,0.5)]`}
+            className={`absolute flex flex-col items-center justify-center p-2 md:p-4 rounded-full border border-white/10 bg-secondary/80 backdrop-blur-sm z-10 hover:border-accent-cyan/50 transition-colors shadow-[0_0_15px_rgba(0,0,0,0.5)] transform -translate-x-1/2 -translate-y-1/2`}
             style={{ left: x, top: y }}
         >
-            <div className={`font-bold ${color} text-lg md:text-xl mb-1`}>{name}</div>
-            <div className="text-xs text-text-secondary">{level}%</div>
+            <div className={`font-bold ${color} text-sm md:text-xl mb-1`}>{name}</div>
+            <div className="text-[10px] md:text-xs text-text-secondary">{level}%</div>
 
             {/* Circular Progress (simplified CSS border) */}
             <div className={`absolute inset-0 rounded-full border-2 border-transparent border-t-${color.replace('text-', '')}/50 w-full h-full animate-spin-slow`}></div>
